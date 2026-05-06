@@ -11,7 +11,7 @@ def launch_ui():
             # ── LEFT: CHAT AREA ─────────────────────────────────────────────
             with gr.Column(scale=8):
                 with gr.Row():
-                    gr.Markdown("# Varuna\nARIA Intelligence Layer", elem_classes=["title-text"])
+                    gr.Markdown("# ARIA\nIntelligence Layer", elem_classes=["title-text"])
                     status_label = gr.HTML(ui_engine.get_status_text(), elem_id="status-container")
                 
                 # The Chat interface

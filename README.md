@@ -1,4 +1,4 @@
-# Varuna (ARIA)
+ARIA
 
 **Adaptive Reasoning & Intent Architecture**
 
@@ -52,8 +52,8 @@ You  ──►  InputAnalyser  ──►  ModelRouter  ──►  PromptBuilder 
 ## Quick Start
 
 ```bash
-git clone https://github.com/vasishtaved/varuna.git
-cd varuna
+git clone https://github.com/vasishtaved/aria.git
+cd aria
 pip install -r requirements.txt
 ```
 

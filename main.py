@@ -32,7 +32,7 @@ from aria.core_engine      import AriaEngine
 
 console = Console()
 
-ARIA_BANNER          = """[bold green]Varuna (ARIA)[/bold green] [dim]— Adaptive Reasoning & Intent Architecture[/dim] [dim]v1.0[/dim]"""
+ARIA_BANNER          = """[bold green]ARIA[/bold green] [dim]— Adaptive Reasoning & Intent Architecture[/dim] [dim]v1.0[/dim]"""
 PERSONALITY_STORE_KEY = "personality_scores"
 QUIT_WORDS           = {"quit", "exit", "bye", "q", "/quit", "/exit"}
 
