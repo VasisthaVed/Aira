@@ -57,9 +57,21 @@ cd aria
 pip install -r requirements.txt
 ```
 
+### 1. Launch the Web UI (Recommended)
+ARIA features a beautiful Cyber-Slate glassmorphism dashboard. Launch it, open the settings panel, and paste your API key. ARIA will automatically detect your provider based on the key prefix (e.g., `gsk_` for Groq, `xai-` for xAI).
+
 ```bash
-# Gemini (free tier) — recommended for first run
-export GEMINI_API_KEY="your-key-here"
+python main.py ui
+```
+
+### 2. Or run in the CLI
+
+```bash
+# ARIA auto-detects providers based on the key prefix!
+# gsk_* = Groq, xai-* = xAI, sk-* = OpenAI, AIza* = Gemini
+
+export GROQ_API_KEY="gsk_your_key" 
+# or export GEMINI_API_KEY="AIza_your_key"
 python main.py chat
 
 # Or run fully offline with Ollama
@@ -96,11 +108,13 @@ quit / exit / bye   # End session
 
 | Backend | Type | How to enable |
 |---|---|---|
-| **Gemini 2.0 Flash** | Cloud — free tier | `GEMINI_API_KEY` env var |
+| **Groq (Llama 3)** | Cloud — ultra-fast | Paste `gsk_...` key in UI |
+| **xAI (Grok)** | Cloud | Paste `xai-...` key in UI |
+| **Gemini 2.0 Flash** | Cloud | Paste `AIza...` key in UI |
+| **OpenAI GPT-4o** | Cloud | Paste `sk-...` key in UI |
 | **Ollama** | Local / offline | `python main.py config set backend ollama` |
-| **Claude Sonnet** | Cloud | `ANTHROPIC_API_KEY` env var + `pip install anthropic` |
-| **OpenAI GPT-4o-mini** | Cloud | `OPENAI_API_KEY` env var + `pip install openai` |
-| **OpenRouter** | Cloud multi-model | `OPENROUTER_API_KEY` env var + `pip install requests` |
+| **Claude Sonnet** | Cloud | `ANTHROPIC_API_KEY` env var |
+| **OpenRouter** | Cloud multi-model | `OPENROUTER_API_KEY` env var |
 
 The model router picks the backend automatically. You can override with `--backend`:
 
