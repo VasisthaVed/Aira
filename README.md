@@ -20,7 +20,7 @@ Most AI tools treat everyone the same. ARIA doesn't. It builds a persistent mode
 ---
 
 ## How It Works
-
+![ARIA Flow](flow_work.png)
 ```
 You  ──►  InputAnalyser  ──►  ModelRouter  ──►  PromptBuilder  ──►  AI
                 │                   │                  │
