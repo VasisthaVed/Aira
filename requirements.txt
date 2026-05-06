@@ -1,0 +1,23 @@
+# Core
+google-genai>=0.8.0
+click>=8.1.0
+rich>=13.0.0
+python-dotenv>=1.0.0
+
+# Intelligence & Memory
+scikit-learn>=1.4.0
+
+# Semantic Memory (Optional: uncomment to enable)
+# mem0ai>=0.1.0
+# chromadb>=0.4.0
+
+# MCP Integration
+mcp[cli]>=1.0.0
+
+# UI
+gradio>=4.0.0
+
+# Optional Cloud Backends (install only if needed)
+# anthropic>=0.25.0
+# openai>=1.0.0
+# requests>=2.31.0
