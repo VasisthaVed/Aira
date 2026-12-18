@@ -1,3 +1,5 @@
+> **Archived (2026-12-18).** Early one-day experiment, kept read-only for reference. Not maintained. Current work: [mcpflight](https://github.com/VasisthaVed/mcpflight) and [siftsec](https://github.com/VasisthaVed/siftsec).
+
 ARIA
 
 **Adaptive Reasoning & Intent Architecture**
@@ -6,14 +8,14 @@ ARIA
 
 ![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![License MIT](https://img.shields.io/badge/License-MIT-22c55e)
-![Tests](https://img.shields.io/badge/Tests-33%2F33%20passing-22c55e)
+![Status](https://img.shields.io/badge/status-archived-lightgrey)
 ![Local First](https://img.shields.io/badge/Local--First-Privacy%20Native-06b6d4)
 
 </div>
 
 ---
 
-ARIA sits between you and your AI. It learns how you think, remembers everything you've told it, and calibrates every response so you never have to write a prompt again.
+ARIA was an early experiment in a local-first personalization layer for LLM chats — analysing intent, routing between local and cloud models, and building profile-aware prompts. The description below reflects what was prototyped, not a production-tested product.
 
 Most AI tools treat everyone the same. ARIA doesn't. It builds a persistent model of *you* — your communication style, your goals, your work context — and uses that to shape how the AI responds before you ever see a word.
 
@@ -52,8 +54,8 @@ You  ──►  InputAnalyser  ──►  ModelRouter  ──►  PromptBuilder 
 ## Quick Start
 
 ```bash
-git clone https://github.com/vasishtaved/aria.git
-cd aria
+git clone https://github.com/VasisthaVed/Aira.git
+cd Aira
 pip install -r requirements.txt
 ```
 
